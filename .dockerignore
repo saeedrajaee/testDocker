@@ -1,0 +1,6 @@
+Dockerfile
+.git
+.next
+.dockerignore
+.README.md
+.node_modules
